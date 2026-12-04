@@ -178,6 +178,8 @@ With general $`\beta,d`$, use the boxed accuracy inequality, including the $`R`$
 
 The present instrument model has no dead time and changes its displacement immediately after a click. Finite response time and phase noise with temporal correlations would require a larger detector model. They are outside the exact formula's assumptions.
 
+For simultaneous correctness, the [joint imperfection analysis](joint-imperfections.md) treats a common real displacement error and independent dark clicks. It separates the group cost of following a genuine change from the group cost of false reversals.
+
 ## 5. Verification
 
 [The tracking verification script](../verification/verify_tracking.py) compares the formula with independently assembled augmented-generator stationary states for real and complex displacement. Random positive joint states test both the transient correlation equations and the identity that forgetting the record preserves $`\mathcal L`$. These checks include the imaginary-displacement forcing term, which would be lost by incorrectly using the real-displacement no-count generator.

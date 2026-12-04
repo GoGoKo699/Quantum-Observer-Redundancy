@@ -143,7 +143,11 @@ With ideal displacement, no drive and dark-click rate $`d`$, the floor is
 e_{\mathrm{dark}}=\frac{d}{2(2\gamma+d)}.
 ```
 
-Reducing the drive alone does not remove either fixed floor. Detection loss instead reduces the received signal coupling. The [imperfection analysis](../science/imperfections.md) combines these effects in an exact stationary formula and accuracy inequality. Its scaling conditions identify when the ideal leading coefficient survives. These are guarantees and limitations of the specified receiver, not a universal impossibility theorem for every detector with noise.
+Reducing the drive alone does not remove either fixed floor. Detection loss instead reduces the received signal coupling. The [imperfection analysis](../science/imperfections.md) combines these effects in an exact stationary formula and accuracy inequality. Its scaling conditions identify when the ideal leading coefficient survives. These guarantees concern the specified receiver.
+
+For a group of $`R`$ equally supplied observers, each detector now receives $`\gamma=\xi\Gamma/R`$. One false click leaves a typical bit wrong for a time of order $`1/(4\gamma)`$. There are $`R`$ detectors where this can happen, leading to a contribution of order $`dR^2/(4\xi\Gamma)`$. By comparison, the shared drive produces group risk of order $`\Omega^2R H_R/(16\xi\Gamma^2)`$. Its harmonic factor comes from waiting for the last observer to catch up.
+
+The [joint imperfection proof](../science/joint-imperfections.md) closes the moments of the exact quantum instrument, bounds its joint error with two biased-reset models and shows that equal splitting attains the optimal leading coefficient over fixed splits. A common real offset $`\beta`$ adds $`R(\beta-1)^2/4`$ to the same leading budget.
 
 ## 8. What the complete argument establishes
 

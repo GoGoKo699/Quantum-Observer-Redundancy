@@ -294,10 +294,10 @@ The counting and quantum-limit thread runs from M12 to M19. The classical-refere
 **What detector accuracy the ideal count requires**
 
 - **Central question:** When does detector noise change the leading coefficient or prevent a stringent target from being reached?
-- **Understanding target:** Separate calibration and dark-count floors from loss of received signal, and relate their required scaling to the many-observer accuracy budget.
+- **Understanding target:** Separate calibration and dark-count floors from loss of received signal, and derive the distinct group costs of a genuine change and independent false reversals in the small-error regime.
 - **Dependencies and story role:** [M26](#m26), [M27](#m27). Connects the ideal capacity theorem to the conditions under which its explicit receiver retains that performance.
-- **Conceptual connection:** Fixed noise does not disappear when the drive is weakened; the exact inequality determines which part of the error budget remains available for tracking.
-- **Source pointers:** W&M §4.8 provides the imperfect-detection foundation; the project gives the finite accuracy inequality and its asymptotic scaling. Project: [Accuracy budget](../science/imperfections.md#3-what-consumes-the-accuracy-budget); [detection loss and sharing](../science/imperfections.md#4-inefficient-detection-and-output-sharing).
+- **Conceptual connection:** Weaker branches take longer to correct false reversals. The dark-count contribution grows quadratically with observer count, while shared changes add the harmonic waiting factor.
+- **Source pointers:** W&M §4.8 provides the imperfect-detection foundation; the project gives the finite accuracy inequality and its asymptotic scaling. Project: [Accuracy budget](../science/imperfections.md#3-what-consumes-the-accuracy-budget); [detection loss and sharing](../science/imperfections.md#4-inefficient-detection-and-output-sharing), and [joint crossover](../science/joint-imperfections.md).
 
 ### M29
 

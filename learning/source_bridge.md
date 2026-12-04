@@ -219,6 +219,8 @@ e_\beta
 
 Thus retaining the ideal leading coefficient requires $`|1-\beta|^2=o(\delta)`$ and $`d=o(\Omega^2/\Gamma)`$. The result explains an accuracy budget for the specified flip-after-click receiver. It does not prove that its noisy error floor is unavoidable for every possible receiver. Finite response time and temporally correlated calibration noise require a different detector model.
 
+The [joint imperfection analysis](../science/joint-imperfections.md) extends the same block instrument to every guess sector at once for a common real displacement error. The subset correlations give a stationary recurrence. Comparison with a common flip clock and independent biased reset clocks then shows why the aggregate dark-count term scales as $`R^2`$, while waiting for the last correction after a genuine change produces $`R H_R`$. These bounds concern probabilities at the terminal test.
+
 ## Reading the complete argument
 
 The conceptual route joins three kinds of material:

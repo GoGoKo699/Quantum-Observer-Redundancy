@@ -56,6 +56,15 @@ For ideal one-bit counting, equal shares uniquely maximize stationary all-correc
 
 At $`R=100`$ and $`a=0.01`$, each observer errs with probability $`0.98\%`$, while the probability that at least one is wrong is $`5.03\%`$. In the small-error regime the group error is asymptotic to $`aH_R`$, where $`H_R=\sum_{j=1}^R1/j`$. Requiring every guess to be right cuts the supported one-bit observer count by a logarithmic factor when the allowed error tends to zero and the count diverges. The [joint law and allocation proof](science/unanimity.md) derive this from the stationary quantum instrument.
 
+With common detector efficiency $`\xi`$, independent dark clicks of rate $`d`$ and a common real relative displacement $`\beta`$, the [imperfect-detector law](science/joint-imperfections.md) gives the optimal group error over fixed splits of this one-bit receiver:
+
+```math
+E_R\sim\frac{\Omega^2 R H_R}{16\xi\Gamma^2}
++\frac{dR^2}{4\xi\Gamma}+\frac{R(\beta-1)^2}{4}.
+```
+
+The sum tends to zero in this limit, and equal splitting attains its leading value. Dark counts require tighter control for group reliability than for individual accuracy because each branch becomes weaker as the number of possible false reversals grows.
+
 ## Reading routes
 
 | What you want to understand | Start here |
@@ -68,7 +77,7 @@ At $`R=100`$ and $`a=0.01`$, each observer errs with probability $`0.98\%`$, whi
 | Why adaptive quadrature choice retains the logarithm | [Diffusive homodyne](science/homodyne.md) |
 | How individual errors determine the number of observers | [Observer counts](science/observer_counts.md) |
 | How often all counting observers are right | [Simultaneous correctness](science/unanimity.md) |
-| Which detector imperfections consume the accuracy budget | [Calibration, loss and dark counts](science/imperfections.md) |
+| Which detector imperfections consume the accuracy budget | [Single-observer accuracy](science/imperfections.md) and [group reliability](science/joint-imperfections.md) |
 | What is inherited and what the proofs add | [Related work](references/related-work.md) and [bibliography](references/references.bib) |
 
 The [science entrypoint](science/README.md) connects the arguments. [llms.txt](llms.txt) maps questions to their authoritative sources.
@@ -82,6 +91,7 @@ python -m pip install -r verification/requirements.txt
 python verification/verify_tracking.py
 python verification/verify_quantum_limit.py
 python verification/verify_unanimity.py
+python verification/verify_joint_imperfections.py
 python verification/generate_comparison.py
 ```
 
@@ -89,7 +99,7 @@ The check scripts cover independently constructed matrix models, field-overlap i
 
 ## Scope
 
-The comparison holds the total source dephasing $`\Gamma`$ fixed and supplies phase references, local oscillators and ideal local control. It does not optimize total apparatus energy or bandwidth. The homodyne theorem concerns diffusive quadrature currents, not all Gaussian receivers. The quantum converse covers received fractions at most one half; [complete collection](science/quantum_limit.md#10-complete-output-access-is-a-genuine-exception) is a distinct endpoint. Ideal counting is asymptotically optimal in the stated regime, with no claim of unrestricted finite-parameter optimality. The proofs use the exact quantum source, with an explicitly controlled classical comparison only in the homodyne argument.
+The comparison holds the total source dephasing $`\Gamma`$ fixed and supplies phase references, local oscillators and ideal local control. It does not optimize total apparatus energy or bandwidth. The homodyne theorem concerns diffusive quadrature currents, not all Gaussian receivers. The quantum converse covers received fractions at most one half; [complete collection](science/quantum_limit.md#10-complete-output-access-is-a-genuine-exception) is a distinct endpoint. Ideal counting is asymptotically optimal in the stated regime, with no claim of unrestricted finite-parameter optimality. The proofs use the exact quantum source. The homodyne and joint counting accounts use controlled classical comparisons for their respective error criteria.
 
 ## Purpose and contact
 

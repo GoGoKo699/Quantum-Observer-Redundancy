@@ -11,6 +11,7 @@ This project studies causal prediction of a terminal projective Z outcome of a d
 - Fixed-allocation optimality, observer-count asymptotics and finite examples: science/observer_counts.md
 - Exact joint error law, optimal equal split and harmonic penalty: science/unanimity.md
 - Calibration, detector efficiency, dark counts and exact accuracy condition: science/imperfections.md
+- Joint real-amplitude calibration and independent dark-count law, exact recurrence, and leading fixed-allocation optimum: science/joint-imperfections.md
 - Connected reading order: science/README.md
 - Attribution and limits of literature comparisons: references/related-work.md
 - Bibliographic identities: references/references.bib
@@ -27,4 +28,4 @@ The common map has eleven background milestones and nineteen narrative milestone
 
 ## Essential distinctions
 
-The counting formula is exact for the specified receiver; unrestricted quantum optimality is asymptotic. The quantum converse is uniform for received fractions at most one half. The homodyne theorem is for a diffusive quadrature current, not finite-local-oscillator counting or all Gaussian preprocessing. Its finite bracket requires r^2 + eta < 1. The classical Wonham error is a reference in that bracket. The marginal bounds concern individual error. The separate stationary joint law optimizes simultaneous correctness over fixed splits for ideal one-bit nulling receivers. Long-run operation precedes the small-parameter limit. The observer-count logarithm requires the stated joint weak-drive and small-tolerance regime. Read the source pages before transferring a result to a different task.
+The counting formula is exact for the specified receiver; unrestricted quantum optimality is asymptotic. The quantum converse is uniform for received fractions at most one half. The homodyne theorem is for a diffusive quadrature current, not finite-local-oscillator counting or all Gaussian preprocessing. Its finite bracket requires r^2 + eta < 1. The classical Wonham error is a reference in that bracket. The marginal bounds concern individual error. The separate stationary joint law optimizes simultaneous correctness over fixed splits for ideal one-bit nulling receivers. With imperfect real displacement and independent dark counts, the leading joint error is optimized by equal shares. Across R receivers the drive, dark counts, and displacement contribute distinct harmonic, quadratic, and linear factors. Long-run operation precedes the small-parameter limit. The observer-count logarithm requires the stated joint weak-drive and small-tolerance regime. Read the source pages before transferring a result to a different task.

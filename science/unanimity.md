@@ -158,4 +158,6 @@ To see this, evaluate the joint error at integer counts asymptotic to $`(1\pm\et
 
 The fixed-split optimum is exact for the ideal one-bit counting policy. Whether another local receiver can improve the simultaneous-correctness scaling is open. The shared-flip representation computes the stationary terminal event. Its rates do not specify a physical trajectory for the driven source.
 
+The [imperfect-detector extension](joint-imperfections.md) keeps the same all-correct score and fixed-split resource. It gives a finite recurrence and a leading allocation theorem with independent dark clicks and a common real displacement error.
+
 [Related work](../references/related-work.md#several-observers-and-objectivity) traces the classical beta law and prior consensus criteria. [The independent generator check](../verification/README.md#what-is-checked) verifies the full wrong-guess distribution on small instances.

@@ -30,7 +30,12 @@ TOLERANCE = 1e-10
 
 
 def augmented_generator(
-    omega: float, total_rate: float, branches: tuple[float, ...]
+    omega: float,
+    total_rate: float,
+    branches: tuple[float, ...],
+    *,
+    beta: float = 1.0,
+    dark: float = 0.0,
 ) -> np.ndarray:
     """Build the full hybrid generator from the no-count and count maps."""
     sector_count = 2 ** len(branches)
@@ -42,7 +47,7 @@ def augmented_generator(
     for sector in range(sector_count):
         start = 4 * sector
         jumps = [
-            np.sqrt(branch) * (PAULI_Z - (-1 if sector & (1 << i) else 1) * IDENTITY)
+            np.sqrt(branch) * (PAULI_Z - (-1 if sector & (1 << i) else 1) * beta * IDENTITY)
             for i, branch in enumerate(branches)
         ]
         intensity = sum(jump.conj().T @ jump for jump in jumps)
@@ -52,11 +57,12 @@ def augmented_generator(
             no_count = -1j * (hamiltonian @ matrix - matrix @ hamiltonian)
             no_count += lost_rate * (PAULI_Z @ matrix @ PAULI_Z - matrix)
             no_count -= (intensity @ matrix + matrix @ intensity) / 2
+            no_count -= len(jumps) * dark * matrix
             generator[start : start + 4, column] = no_count.reshape(-1)
 
             for index, jump in enumerate(jumps):
                 target = 4 * (sector ^ (1 << index))
-                received_count = jump @ matrix @ jump.conj().T
+                received_count = jump @ matrix @ jump.conj().T + dark * matrix
                 generator[target : target + 4, column] = received_count.reshape(-1)
 
     return generator

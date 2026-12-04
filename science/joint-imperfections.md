@@ -41,9 +41,9 @@ Here $`\mathcal L\rho=-i[\Omega X/2,\rho]+\Gamma\mathcal D[Z]\rho`$. Summing the
 For a subset $`S`$, use the terminal agreement moments $`A_S`$ and odd-set coherences $`C_S`$ of the [ideal joint calculation](unanimity.md#1-an-exact-stationary-law-for-arbitrary-splitting). With $`g_S=\prod_{i\in S}g_i`$, these moments are
 
 ```math
-A_S=\sum_{\boldsymbol g}g_S\operatorname{Tr}(Z^{|S|}\rho_{\boldsymbol g}),
+A_S=\sum_{\boldsymbol g}g_S\mathrm{Tr}(Z^{|S|}\rho_{\boldsymbol g}),
 \qquad
-C_S=\sum_{\boldsymbol g}g_S\operatorname{Tr}(Y\rho_{\boldsymbol g})
+C_S=\sum_{\boldsymbol g}g_S\mathrm{Tr}(Y\rho_{\boldsymbol g})
 \quad (|S|\text{ odd}).
 ```
 

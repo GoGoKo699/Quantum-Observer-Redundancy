@@ -94,10 +94,10 @@ Each factor of $`F`$ has an increasing, strictly concave logarithm. Indeed,
 
 ```math
 (\log f)'(y)=\frac{\lambda}{(y+\lambda)(y+2\lambda)},
-\qquad 0< y(\log f)'(y)<1\quad(y>0).
+\qquad 0\lt y(\log f)'(y)\lt1\quad(y>0).
 ```
 
-Consequently $`F'>0`$, $`F''\le (F')^2/F`$, and $`xF'(x)/F(x)<k-1`$. At $`r_0=s/k`$, the last inequality gives $`G'(r_0)>0`$, since $`s-r_0=(k-1)r_0`$. The logarithm of $`G`$ is strictly concave on $`(0,s)`$, so the region where $`G'\ge0`$ is an initial interval containing $`r_0`$. In that interval $`rF'(s-r)/F(s-r)\le1`$ and
+Consequently $`F'>0`$, $`F''\le (F')^2/F`$, and $`xF'(x)/F(x)\lt k-1`$. At $`r_0=s/k`$, the last inequality gives $`G'(r_0)>0`$, since $`s-r_0=(k-1)r_0`$. The logarithm of $`G`$ is strictly concave on $`(0,s)`$, so the region where $`G'\ge0`$ is an initial interval containing $`r_0`$. In that interval $`rF'(s-r)/F(s-r)\le1`$ and
 
 ```math
 G''(r)=rF''(s-r)-2F'(s-r)\le -F'(s-r)<0.

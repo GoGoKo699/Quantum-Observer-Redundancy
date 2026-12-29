@@ -4,7 +4,7 @@ A driven qubit emits one output field, which several observers receive in fixed 
 
 The selected educational anchor is **H. M. Wiseman and G. J. Milburn, *Quantum Measurement and Control*, first edition (Cambridge University Press, 2010)**, abbreviated **W&M** below. All chapter and section numbers refer to that edition. The [source bridge](source_bridge.md#selected-source) records the edition, notation and topic routes; the publisher provides a [table of contents](https://assets.cambridge.org/97805218/04424/frontmatter/9780521804424_frontmatter.pdf). The book supplies measurement and stochastic foundations. The linked scientific pages supply the project's constructions, bounds and exact assumptions.
 
-The map contains exactly **30 milestones in two phases**. Eleven background milestones assemble three languages: quantum instruments and output fields, stochastic inference, and binary discrimination. Nineteen narrative milestones follow the local counting mechanism and the two distinct lower-bound arguments into the shared-resource result, its accuracy requirements and its interpretation. M11 and M30 synthesize their respective phases.
+The map contains exactly **30 milestones in two phases**. Eleven background milestones assemble three languages: quantum instruments and output fields, stochastic inference, and binary discrimination. Nineteen narrative milestones follow the local counting mechanism and the marginal and simultaneous decision bounds into the shared-resource result, its accuracy requirements and its interpretation. M11 and M30 synthesize their respective phases.
 
 | Phase | Milestones | Progression |
 |---|---|---|
@@ -127,7 +127,7 @@ Each milestone is an understanding target with dependencies and source pointers.
 
 ## Phase II: narrative and innovation
 
-The counting and quantum-limit thread runs from M12 to M19. The classical-reference and exact-quantum homodyne thread runs from M20 to M23. They meet at M24 and support the allocation, capacity and interpretation milestones that follow.
+The counting and quantum-limit thread runs from M12 to M19. The classical-reference and exact-quantum homodyne thread runs from M20 to M23. They meet at M24. M25 and M26 introduce the simultaneous decision problem and connect both scores to supported observer counts.
 
 ### M12
 
@@ -261,23 +261,23 @@ The counting and quantum-limit thread runs from M12 to M19. The classical-refere
 
 ### M25
 
-**Why equal sharing is optimal**
+**Equal sharing and the weakest observers**
 
-- **Central question:** Why does equal sharing solve both the marginal allocation problem and the all-correct allocation problem for ideal counting?
-- **Understanding target:** Recover the weakest-branch emulation argument for marginal accuracy. For the joint event, explain how the exponential-order recursion and tangent inequality give equal rates.
-- **Dependencies and story role:** [M04](#m04), [M09](#m09), [M11](#m11), [M24](#m24). Converts single-observer performance into a statement about all fixed allocations.
-- **Conceptual connection:** Access monotonicity and a marginal error criterion let independent copies of an actual receiver establish equal-sharing feasibility despite correlated source records.
-- **Source pointers:** W&M §1.4 and §4.8 provide generalized-measurement and partial-detection foundations; the allocation argument is supplied by the project. Project: [Weakest-branch proof](../science/observer_counts.md#1-fixed-allocations-and-the-weakest-branch) and [joint law and optimal split](../science/unanimity.md).
+- **Central question:** Why can one weak branch settle marginal allocation while a group of weak branches is needed for the joint quantum bound?
+- **Understanding target:** Recover the weakest-branch emulation argument for marginal accuracy. For ideal counting, explain how the exponential-order recursion and tangent inequality give equal rates. For arbitrary receivers, select many weak branches with vanishing total share and use their summed squared overlaps to bound all-correct success.
+- **Dependencies and story role:** [M04](#m04), [M09](#m09), [M11](#m11), [M19](#m19), [M24](#m24). Combines the memory argument with the fixed allocation constraint.
+- **Conceptual connection:** Shared memory may correlate the answers. The joint proof bounds two all-correct probabilities together by applying local operator inequalities to a single shared state.
+- **Source pointers:** W&M §§1.4, 2.7 and 4.8 supply foundations for measurements, decisions and partial access. Compare the [weakest-branch proof](../science/observer_counts.md#1-fixed-allocations-and-the-weakest-branch), [joint counting optimum](../science/unanimity.md) and [joint quantum bound](../science/joint-quantum-limit.md).
 
 ### M26
 
 **From error to the observer-count laws**
 
 - **Central question:** How do the marginal and simultaneous error laws determine supported observer counts?
-- **Understanding target:** Follow the attainable and excluded threshold counts, retain the joint accuracy/drive condition, and explain why monotonicity excludes larger counts without extrapolating a small-parameter remainder.
+- **Understanding target:** Follow the attainable and excluded threshold counts, retain the joint accuracy/drive condition, and explain why monotonicity excludes larger counts. Invert the group law by solving $`R\log R=B`$ for $`B=16\epsilon/s^2`$.
 - **Dependencies and story role:** [M24](#m24), [M25](#m25). Establishes the project's shared-resource consequence.
-- **Conceptual connection:** The marginal homodyne logarithm and the harmonic factor in the joint counting law arise from different mechanisms. Diverging counts make integer rounding negligible.
-- **Source pointers:** W&M §2.7 supplies the decision-error foundation; the resource inversion and joint limit are project results. Project: [Marginal threshold theorem](../science/observer_counts.md#3-the-observer-count-theorem) and [simultaneous threshold](../science/unanimity.md#5-the-growing-observer-limit).
+- **Conceptual connection:** The marginal homodyne logarithm comes from the filtering problem. In the joint quantum bound the time for many weak records to become distinguishable fixes the logarithm. Pairing rare changes with matching no-change mass preserves the error coefficient.
+- **Source pointers:** W&M §2.7 supplies the decision-error foundation; the resource inversion and joint limit are project results. Project: [Marginal threshold theorem](../science/observer_counts.md#3-the-observer-count-theorem), [counting threshold](../science/unanimity.md#5-the-growing-observer-limit) and [unrestricted local threshold](../science/joint-quantum-limit.md#consequence-for-the-observer-count).
 
 ### M27
 
@@ -304,8 +304,8 @@ The counting and quantum-limit thread runs from M12 to M19. The classical-refere
 **Analytical proof, numerical evidence and attribution**
 
 - **Central question:** What supports each part of the result, and which conclusions cannot be established by finite numerical checks?
-- **Understanding target:** Match augmented-generator, Choi, overlap, quadrature and renewal checks to the algebra they test; distinguish those checks from the physical genie and arbitrary-policy proofs; identify the inherited filtering, discrimination and receiver ideas.
-- **Dependencies and story role:** [M18](#m18), [M21](#m21), [M23](#m23), [M28](#m28). Reviews the assembled result through its evidence and source dependencies.
+- **Understanding target:** Match augmented-generator, Choi, overlap, quadrature and renewal checks to the algebra they test. Explain how a largest eigenvalue checks a simultaneous decision bound at fixed dimension, what remains to prove for all memories, and which discrimination ideas are inherited.
+- **Dependencies and story role:** [M18](#m18), [M21](#m21), [M23](#m23), [M26](#m26), [M28](#m28). Reviews the assembled result through its evidence and source dependencies.
 - **Conceptual connection:** Independent finite constructions can detect convention or coefficient errors, while uniform guarantees and the scope of a contribution require their analytical and bibliographic arguments.
 - **Source pointers:** W&M §3.6 and Appendix B.5 provide positivity and diffusion foundations. The project verification route and primary related-work account supply the evidence and attribution boundaries. Project: [Verification coverage](../verification/README.md#what-is-checked); [analytical obligations](../verification/README.md#what-remains-analytical); [related work and contribution](../references/related-work.md).
 
@@ -316,5 +316,5 @@ The counting and quantum-limit thread runs from M12 to M19. The classical-refere
 - **Central question:** What can the complete argument say about many observers agreeing on a changing quantum observable?
 - **Understanding target:** Explain the optimal quantum count, the smaller diffusive-homodyne count and their logarithmic ratio together with fixed sharing, causal access, apparatus assumptions, calibration requirements and the distinction between marginal accuracy and unanimity.
 - **Dependencies and story role:** [M11](#m11), [M19](#m19), [M24](#m24), [M26](#m26), [M28](#m28), [M29](#m29). Synthesizes the narrative from local receiver actions to the full operational contribution and its limits.
-- **Conceptual connection:** The observers can be scored individually or on simultaneous correctness. A shared source correlates their errors, as seen in the exact stationary counting law.
-- **Source pointers:** W&M §§1.4, 2.7, 4.7 and 4.8 provide the common measurement, decision, monitoring and access framework; the combined scientific statement resides in the project. Project: [Physical interpretation](../science/observer_counts.md#5-physical-interpretation); [marginal resource criterion](../science/model.md#4-the-resource-and-the-observer-count); [scientific proof route](../science/README.md).
+- **Conceptual connection:** The observers can be scored individually or on simultaneous correctness. A shared source correlates their errors, as seen in the exact stationary counting law. Even initially shared entanglement leaves the leading group penalty intact in the weak-drive, growing-group regime.
+- **Source pointers:** W&M §§1.4, 2.7, 4.7 and 4.8 provide the common measurement, decision, monitoring and access framework; the combined scientific statement resides in the project. Project: [Physical interpretation](../science/observer_counts.md#5-physical-interpretation); [marginal resource criterion](../science/model.md#4-the-resource-and-the-observer-count), [group criterion](../science/joint-quantum-limit.md#result-and-access) and [scientific proof route](../science/README.md).

@@ -10,7 +10,8 @@ The question is whether the same fixed quantum output supports different numbers
 6. [Imperfections](imperfections.md) gives an exact accuracy condition for calibration, loss and dark counts in the counting construction.
 7. [Simultaneous correctness](unanimity.md) gives the stationary joint error law for ideal counting, proves equal sharing optimal for the all-correct event and derives its observer-count scaling.
 8. [Imperfect simultaneous tracking](joint-imperfections.md) derives a finite joint recurrence and the optimal leading reliability law with common real displacement error, loss and independent dark counts.
+9. [Joint quantum limit](joint-quantum-limit.md) combines a weak subset of the output, actual projections on discarded branches and a local discrimination bound to prove a sharp group penalty even with preshared entanglement.
 
-For a first reading, follow the model, counting and observer-count pages, then return to the two lower-bound arguments. For proof review, read the model first and treat the quantum-limit and homodyne pages as separate arguments. Both feed the observer-count theorem; neither assumes the other's converse.
+For a first reading, follow the model, counting and observer-count pages, then return to the marginal lower bounds. For the group score, read the ideal joint counting law for attainability and the joint quantum limit for the converse. For proof review, read the model first and treat the quantum-limit and homodyne pages as separate arguments. Both feed the observer-count theorem; neither assumes the other's converse.
 
 [Related work](../references/related-work.md) identifies the imported filtering, discrimination and monitoring ingredients. [Verification](../verification/README.md) documents the finite numerical checks and generated examples. The assumptions, quantifiers and proof of each result reside in its linked scientific page.

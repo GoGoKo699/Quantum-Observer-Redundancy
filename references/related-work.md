@@ -46,6 +46,10 @@ Binary quantum minimum-error discrimination itself is also imported. The finite 
 
 [Singh et al. (2018), Eq. (5)](https://doi.org/10.1063/1.5033560) obtain a beta law for an exponentially filtered classical telegraph signal. The beta identity is a classical antecedent. The quantum counting theorem starts from the joint click instrument, recovers the stationary reset-and-flip equations, and uses them to optimize the output allocation.
 
+[Majenz, Ozols, Schaffner and Tahmasbi (2024)](https://arxiv.org/abs/2111.01209) formulate local simultaneous state discrimination. The players cannot communicate and must all identify the same label. Shared entanglement can help in some of their examples. [Fields, Várga and Bergou (2020)](https://arxiv.org/abs/2005.11656) optimize joint correctness when observers measure one qubit in sequence and guess its initial preparation. Here the parties receive separate fields in parallel and the target is the source's final measurement.
+
+The [joint quantum bound](../science/joint-quantum-limit.md) reduces rare changes of the driven source to simultaneous binary tests on approximately product fields with common older memory. It combines single-site Helstrom discrimination and a standard positive-operator inequality, see [Kittaneh (2002)](https://jot.theta.ro/jot/archive/2002-048-001/2002-048-001-006.html). Choosing a sufficiently large set of weak branches and pairing the two histories at equal weight make this estimate sharp for the leading tracking error. These arguments do not establish a general formula for simultaneous state discrimination.
+
 ## Waveform and change-point detection
 
 [Tsang and Nair (2012)](https://doi.org/10.1103/PhysRevA.86.042115) derive quantum limits for waveform detection. Their fidelity bounds and Kennedy-type receivers show how nulling a pure reference can give zero false alarms and favorable detection exponents, including stochastic alternatives. Their §§V–VI are especially relevant to the optical mechanism here. This work already rules out attributing the qualitative benefit of a dark reference, or its advantage over homodyne detection, to the present project. Its hypotheses concern detection over a specified observation interval; it does not give the stationary present-state Bayes optimum of the partially observed driven source.
@@ -58,7 +62,7 @@ Binary quantum minimum-error discrimination itself is also imported. The finite 
 
 ## Contribution and limits of the comparison
 
-The scientific account proves five complementary statements:
+The scientific account establishes six complementary results.
 
 | Statement | Role beyond the inherited ingredient |
 |---|---|
@@ -66,8 +70,9 @@ The scientific account proves five complementary statements:
 | The optimum partial-output quantum error has the same leading coefficient. | Controls arbitrary causal quantum memory by a physical lost-output instrument, exact field overlaps, and a uniform renewal estimate. |
 | The optimum diffusive homodyne error retains a leading logarithmic penalty in the weak-fragment, small-error regime, even with arbitrary adaptive phase. | Connects the classical comparator to the exact quantum source through a relative, policy-uniform bound, with a fixed real quadrature attaining the leading error. |
 | Equal splitting maximizes simultaneous correctness for ideal one-bit counting. | Gives the exact stationary joint law and the harmonic-number penalty relative to marginal correctness. |
+| For a growing group, arbitrary noncommunicating receivers face the same leading group error as ideal counting. | Bounds simultaneous success even with preshared entanglement, using weak branches and a comparison weighted by the probability of one change. |
 | Independent dark counts, real displacement error and detector loss give a matched leading group reliability law for one-bit counting. | Directly treats the noisy joint instrument and optimizes its leading all-correct probability over fixed output splits. |
 
-The resulting observer-count separation follows from these matched receiver limits at fixed total dephasing. The quantum theorem is uniform for received fractions at most one half. The homodyne asymptotic additionally takes the received fraction to zero. Complete output access is a distinct endpoint: retaining the entire output coherently can outperform the nulling receiver, as explained in [the endpoint analysis](../science/quantum_limit.md#10-complete-output-access-is-a-genuine-exception).
+The resulting observer-count separation follows from these matched receiver limits at fixed total dephasing. The marginal quantum theorem is uniform for received fractions at most one half. The homodyne asymptotic additionally takes the received fraction to zero. Complete output access is a distinct endpoint: retaining the entire output coherently can outperform the nulling receiver, as explained in [the endpoint analysis](../science/quantum_limit.md#10-complete-output-access-is-a-genuine-exception).
 
 These comparisons delimit the contribution relative to the works cited here. They are not a claim that the receiver components, classical logarithm, environmental-observer question, or general benefit of quantum change detection are new. Nor do they establish priority over every possible formulation of a tracking problem. The precise exact-source theorems, receiver classes, and asymptotic domains are the basis for assessing the contribution.

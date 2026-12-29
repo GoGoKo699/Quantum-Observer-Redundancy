@@ -201,6 +201,12 @@ provided $`\epsilon\to0`$, $`s\to0`$, and $`s^2\log(1/\epsilon)=o(\epsilon)`$. T
 
 [The count proof](../science/observer_counts.md) sandwiches attainable and excluded observer numbers. This inversion and allocation argument are supplied by the project. For simultaneous correctness, the [joint counting proof](../science/unanimity.md) keeps every guess sector of the same block instrument. Eliminating coherence at stationarity gives the terminal error distribution through a reset-and-flip process. The order of its resets gives the all-correct law and the optimal allocation.
 
+### Simultaneous decisions with shared memory
+
+For [M25–M26](milestones.md#m25), revisit W&M §§1.4 and 2.7 with a local field and a memory. Insert each candidate pure field into the corresponding success effect, leaving the memory input free. Every fixed memory vector gives an ordinary binary decision experiment. A bound on the sum of successes for **every** such vector is an operator inequality on the memory. The [group proof](../science/joint-quantum-limit.md#a-local-decision-inequality) takes tensor products of those effects before evaluating the shared memory state. The scalar probabilities themselves need not factor.
+
+W&M §§4.2 and 4.7–4.8 provide the background for conditioning on detections and tracing out unavailable output. Here only a small fraction of observers is kept for a lower bound. Projecting the discarded light supplies a real reset at a random time near the beginning of the comparison window. Conditional on the reset outcome, the older memory may still be entangled across laboratories, but it has the same state under both future alternatives. The project then pairs a rare sign change with equally much no-change probability. This step controls approximation errors **relative** to the small probability being bounded. The resulting logarithmic time scale and its coefficient are derived in the [joint quantum limit](../science/joint-quantum-limit.md).
+
 ## Calibration, loss, and dark counts
 
 The imperfect-detection route in §4.8 motivates asking what is lost when an output is not fully detected. Here a detector efficiency $`\xi`$ is modeled by reducing the received strength to $`\gamma=\xi\gamma_{\mathrm{raw}}`$ while leaving the source's total $`\Gamma`$ unchanged.
@@ -232,6 +238,7 @@ The conceptual route joins three kinds of material:
 | Binary quantum discrimination and conditional trajectories | Preserve the actual output experiment, screen old memory, and average exact interval overlaps | [Quantum converse](../science/quantum_limit.md) |
 | Diffusive monitoring and stochastic calculus | Construct a convex Poisson solution and a uniform relative comparison | [Homodyne theorem](../science/homodyne.md) |
 | An error criterion and fixed resource allocation | Invert matched error laws in a controlled joint limit | [Observer counts](../science/observer_counts.md) |
+| Local effects, binary decisions and conditional measurements | Pair rare histories and bound the chance of simultaneous success for arbitrary shared memory | [Joint quantum limit](../science/joint-quantum-limit.md) |
 | Imperfect output detection | Derive a source-preserving noisy instrument and its accuracy budget | [Imperfections](../science/imperfections.md) |
 
 The [30-milestone map](milestones.md) organizes the understanding targets across this material. The [scientific entrypoint](../science/README.md) connects the proofs, and [verification](../verification/README.md) explains what the finite numerical checks establish. The textbook supplies a coherent way into the measurement theory; the repository supplies the specialized argument and its limitations.

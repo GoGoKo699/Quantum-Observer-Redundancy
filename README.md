@@ -48,6 +48,15 @@ The figure shows a single branch at fixed received fraction $`\eta=10^{-4}`$ whi
 
 ## When every observer must be right
 
+A logarithmic penalty is unavoidable even if every observer stores its entire local field and they share entanglement in advance. With fixed output fractions optimized and no communication, the least long-run probability that **anyone** misses the same terminal test satisfies
+
+```math
+E_R^{\mathrm Q}\sim\frac{s^2R\log R}{16},\qquad
+s=\Omega/\Gamma\to0,\quad R\to\infty,\quad s^2R\log R\to0.
+```
+
+One-bit counting with equal shares attains this limit. The [joint quantum bound](science/joint-quantum-limit.md) explains why many weak records force the logarithm even when the errors are correlated. With group tolerance $`\epsilon\to0`$ and $`B=16\epsilon/s^2\to\infty`$, the largest feasible group is asymptotic to $`B/W(B)`$, where $`W(B)e^{W(B)}=B`$.
+
 For ideal one-bit counting, equal shares uniquely maximize stationary all-correct probability at fixed total received coupling and every positive drive. With $`R`$ observers sharing the full output and $`a=s^2R/16`$ for $`s=\Omega/\Gamma`$, the wrong-guess count has a beta-binomial distribution, and
 
 ```math
@@ -77,6 +86,7 @@ The sum tends to zero in this limit, and equal splitting attains its leading val
 | Why adaptive quadrature choice retains the logarithm | [Diffusive homodyne](science/homodyne.md) |
 | How individual errors determine the number of observers | [Observer counts](science/observer_counts.md) |
 | How often all counting observers are right | [Simultaneous correctness](science/unanimity.md) |
+| Why every local receiver faces a group penalty | [Joint quantum limit](science/joint-quantum-limit.md) |
 | Which detector imperfections consume the accuracy budget | [Single-observer accuracy](science/imperfections.md) and [group reliability](science/joint-imperfections.md) |
 | What is inherited and what the proofs add | [Related work](references/related-work.md) and [bibliography](references/references.bib) |
 
@@ -91,6 +101,7 @@ python -m pip install -r verification/requirements.txt
 python verification/verify_tracking.py
 python verification/verify_quantum_limit.py
 python verification/verify_unanimity.py
+python verification/verify_joint_quantum.py
 python verification/verify_joint_imperfections.py
 python verification/generate_comparison.py
 ```
@@ -99,7 +110,7 @@ The check scripts cover independently constructed matrix models, field-overlap i
 
 ## Scope
 
-The comparison holds the total source dephasing $`\Gamma`$ fixed and supplies phase references, local oscillators and ideal local control. It does not optimize total apparatus energy or bandwidth. The homodyne theorem concerns diffusive quadrature currents, not all Gaussian receivers. The quantum converse covers received fractions at most one half; [complete collection](science/quantum_limit.md#10-complete-output-access-is-a-genuine-exception) is a distinct endpoint. Ideal counting is asymptotically optimal in the stated regime, with no claim of unrestricted finite-parameter optimality. The proofs use the exact quantum source. The homodyne and joint counting accounts use controlled classical comparisons for their respective error criteria.
+The comparison holds the total source dephasing $`\Gamma`$ fixed and supplies phase references, local oscillators and ideal local control. It does not optimize total apparatus energy or bandwidth. The homodyne theorem concerns diffusive quadrature currents, not all Gaussian receivers. The marginal quantum converse covers received fractions at most one half; [complete collection](science/quantum_limit.md#10-complete-output-access-is-a-genuine-exception) is a distinct endpoint. Ideal counting is asymptotically optimal in the stated regime, with no claim of unrestricted finite-parameter optimality. The proofs use the exact quantum source. The homodyne and joint counting accounts use controlled classical comparisons for their respective error criteria.
 
 ## Purpose and contact
 

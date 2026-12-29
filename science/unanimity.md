@@ -156,7 +156,7 @@ R_{\rm joint}\sim \frac{B}{W(B)},
 
 To see this, evaluate the joint error at integer counts asymptotic to $`(1\pm\eta)B/W(B)`$ for any fixed $`0<\eta<1`$. There $`R H_R/B\to1\pm\eta`$ and the small-error expansion applies. The exact equal-split success probability decreases with $`R`$, since the added factor is less than one and increasing $`R`$ increases $`q`$ in every earlier factor. The two counts thus bracket the maximum. The [marginal threshold](counting.md#5-equal-sharing-and-verification) for the same receiver is asymptotic to $`B`$ in this regime.
 
-The fixed-split optimum is exact for the ideal one-bit counting policy. Whether another local receiver can improve the simultaneous-correctness scaling is open. The shared-flip representation computes the stationary terminal event. Its rates do not specify a physical trajectory for the driven source.
+The fixed-split optimum is exact for the ideal one-bit counting policy. The [joint quantum bound](joint-quantum-limit.md) shows that arbitrary local receivers, even with shared entanglement, have the same leading group error and observer count in the growing-group regime. Finite-parameter optimality over that larger class remains open. The shared-flip representation computes the stationary terminal event. Its rates do not specify a physical trajectory for the driven source.
 
 The [imperfect-detector extension](joint-imperfections.md) keeps the same all-correct score and fixed-split resource. It gives a finite recurrence and a leading allocation theorem with independent dark clicks and a common real displacement error.
 

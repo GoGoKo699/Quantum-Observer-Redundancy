@@ -127,6 +127,18 @@ With 100 equal counting branches and $`a=s^2R/16=0.01`$, one observer errs with 
 
 The [joint counting law](../science/unanimity.md) gives the chance of at least one error as $`1-\prod_{j=1}^{100}(j+a)/(j+2a)`$, about 5.03%. In the classical stationary representation, a common flip can make every correct observer wrong, and the local correction clocks then run separately. The last clock to finish takes longer, on average, by the harmonic factor $`H_R`$. This accounts for the logarithmic reduction in the count of simultaneously accurate observers.
 
+### Could quantum memories make the mistakes coincide?
+
+Take two equally likely alternatives. Eight observers each receive one pure signal, with local squared overlap $`1/2`$ between the alternatives. The signals form a product under either alternative. Pooling them would give squared overlap $`2^{-8}`$ and Helstrom success $`(1+\sqrt{1-2^{-8}})/2\approx0.999`$ for one collective decision. Under the actual rules each observer must answer locally. Their memories may be entangled. The [local decision inequality](../science/joint-quantum-limit.md#a-local-decision-inequality) bounds the average probability of at least one wrong answer from below by
+
+```math
+\frac{1-\exp[-(8/2)/4]}{2}=\frac{1-e^{-1}}2\approx0.316.
+```
+
+In the tracking problem the alternatives are a recent change and no change. If a particular change has probability $`10^{-6}`$, pair it with just $`10^{-6}`$ of the no-change probability. A conditional lower bound of $`0.316`$ would then contribute $`2\times10^{-6}\times0.316`$ to the total error. This arithmetic is why the proof compares the fields **after** balancing the probabilities. A small absolute error in approximating the whole experiment could easily exceed the event of interest.
+
+For equal shares, a sign difference lasting $`T`$ units of $`1/\Gamma`$ gives squared overlap $`e^{-4T/R}`$ per observer. At $`T=R\log R/4`$ this equals $`1/R`$. The [tracking proof](../science/joint-quantum-limit.md#how-to-isolate-many-weak-records) works just below this time, where even a carefully selected smaller group has a diverging sum of squared overlaps. It gives the same leading group error $`s^2 R\log R/16`$ as counting when $`R\to\infty`$ and $`s^2R\log R\to0`$.
+
 ## 7. The ideal coefficient has an accuracy budget
 
 **Milestones [M27–M28](milestones.md#m27).** The displacement and detector must become sufficiently accurate for the ideal asymptotic count to remain relevant. A complex displacement mismatch changes both the count operators and their no-count representation. The required Hamiltonian correction in that representation preserves the original source generator; it is not applied source feedback.
@@ -153,4 +165,4 @@ The [joint imperfection proof](../science/joint-imperfections.md) closes the mom
 
 **Milestones [M29–M30](milestones.md#m29).** The numerical checks independently construct finite generators, channel states, discrimination problems and quadratures. They can reveal convention, positivity, overlap and coefficient errors. The physical lost-output construction and the bound over every predictable phase remain analytical obligations, supplied by the proofs. The [verification account](../verification/README.md) and [related-work account](../references/related-work.md) separate these kinds of support and credit the inherited tools.
 
-The combined conclusion is operational: a fixed quantum output can support parametrically more accurate causal guesses through displaced counting than through the defined diffusive homodyne class. At stringent tolerance, the ratio of their optimal observer counts grows as one half times the logarithm of the inverse tolerance, in the stated joint regime. For ideal one-bit counting, the exact stationary law also determines how many observers can be right on the same test.
+The combined conclusion is operational: a fixed quantum output can support parametrically more accurate causal guesses through displaced counting than through the defined diffusive homodyne class. At stringent tolerance, the ratio of their optimal observer counts grows as one half times the logarithm of the inverse tolerance, in the stated joint regime. For ideal one-bit counting, the exact stationary law also determines how many observers can be right on the same test. The local decision bound makes its leading group count optimal across all noncommunicating quantum receivers in the stated limit.

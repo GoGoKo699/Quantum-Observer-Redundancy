@@ -86,6 +86,8 @@ The criterion controls each observer's marginal error. If two observers each hav
 
 The [simultaneous-correctness task](unanimity.md) scores a group failure whenever any guess disagrees with the same terminal measurement. It optimizes this event for ideal one-bit counting. The [imperfect-detector extension](joint-imperfections.md) determines the leading group error when each receiver has the same efficiency and real displacement error, with independent dark counts.
 
+The [joint quantum limit](joint-quantum-limit.md) uses the long-run average of the probability of **any** error at that same test. It optimizes over fixed allocations and all local quantum receivers. For this converse one can enlarge the independent-ancilla model to allow initially shared entanglement. The observers still cannot communicate or pool outputs. The attaining receiver needs only independent local control.
+
 ## 5. Dimensionless parameters and proof route
 
 The following conventions are used throughout:
@@ -98,6 +100,6 @@ The following conventions are used throughout:
 | $`q`$ | $`\Omega^2/(8\Gamma\gamma)=r^2/(2\eta)`$ | Classical Wonham comparison parameter |
 | $`\delta`$ | $`\Omega^2/(\Gamma\gamma)=8q`$ | Small-error parameter for the quantum converse |
 
-There are three independent ingredients. The [counting page](counting.md) obtains an exact closed pair of correlation equations and an attainable error. The [quantum-limit page](quantum_limit.md) lower-bounds arbitrary quantum processing using a physical instrument on inaccessible output. The [homodyne page](homodyne.md) compares the exact quantum diffusion with a classical filter through a convex Poisson equation. The last step is uniform in $`q`$, which makes it strong enough to determine a logarithmic separation in [observer counts](observer_counts.md).
+The marginal comparison uses three independent ingredients. The [counting page](counting.md) obtains an exact closed pair of correlation equations and an attainable error. The [quantum-limit page](quantum_limit.md) lower-bounds arbitrary quantum processing using a physical instrument on inaccessible output. The [homodyne page](homodyne.md) compares the exact quantum diffusion with a classical filter through a convex Poisson equation. The last step is uniform in $`q`$, which makes it strong enough to determine a logarithmic separation in [observer counts](observer_counts.md).
 
 The classical telegraph process appears as a comparison model within that proof. The main results do not replace the driven quantum source by an assumed classical process.
